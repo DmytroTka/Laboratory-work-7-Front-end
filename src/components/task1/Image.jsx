@@ -59,10 +59,10 @@ function Image() {
         {images.map((img) => (
           <a
             key={img.id}
-            href="https://miskrada-ks.gov.ua/"
+            href= "https://miskrada-ks.gov.ua/"
             title="Натисніть, щоб перейти на сайт міста"
           >
-            <img src="/image.jpg" alt="Херсон" width={img.width} />
+            <img src={`${import.meta.env.BASE_URL}image.jpg`} alt="Херсон" width={img.width} />
           </a>
         ))}
       </div>
