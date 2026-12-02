@@ -1,0 +1,40 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 10px;
+  text-align: center;
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+.tasks-navigation button{
+  margin-left: 10px;
+}
+
+.tasks-navigation nav {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.tasks-navigation button {
+  background-color: #f0f0f0;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.tasks-navigation button:hover {
+  background-color: #e2e2e2;
+}
+
+.tasks-navigation button.active-btn {
+  background-color: #f3ead3;
+  color: #1f4d3a;
+}
